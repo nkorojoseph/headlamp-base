@@ -92,5 +92,8 @@
     "dashboard",
     "cluster",
     "management"
-  ]
+  ],
+  "dependencies": {
+    "cross-env": "^10.1.0"
+  }
 }
